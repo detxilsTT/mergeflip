@@ -50,7 +50,7 @@ public final class MergeFlip implements ClientModInitializer {
         });
 
         HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("mergeflip", "overlay"),
-                (graphics, delta) -> draw(graphics));
+                graphics -> draw(graphics));
 
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, access) -> dispatcher.register(
                 ClientCommands.literal("flip")
