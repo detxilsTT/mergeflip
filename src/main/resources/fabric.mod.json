@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "mergeflip",
+  "version": "1.0.0",
+  "name": "Merge Flip Finder",
+  "environment": "client",
+  "entrypoints": { "client": ["net.mergeflip.MergeFlip"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
